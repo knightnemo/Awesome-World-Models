@@ -562,6 +562,7 @@ Combining World Models and VLAs:
 
 <!-- end inserted -->
 - **Motus2**: "Motus2: A Self-Evolving General World Model for Dexterous Manipulation". [![arXiv](https://img.shields.io/badge/arXiv-2608.30237-b31b1b.svg)](https://arxiv.org/abs/2608.30237)
+- **WM4VLA**: "Real-Time VLAs with World Model Foresight". [![arXiv](https://img.shields.io/badge/arXiv-2612.17132-b31b1b.svg)](https://arxiv.org/abs/2612.17132) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wm4vla.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/ky-ji/WM4VLA)
 
 ### 6. World Models x Policy Learning
 This subsection focuses on general policy learning methods in embodied intelligence via leveraging world models.
