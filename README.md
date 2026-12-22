@@ -901,6 +901,7 @@ Pixel Space World Models:
 <!-- end inserted -->
 * **Taming generative world models**: "Taming generative world models for zero-shot optical flow extraction". [![arXiv](https://img.shields.io/badge/arXiv-2507.09082-b31b1b.svg)](https://arxiv.org/abs/2507.09082) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/group?id=thecvf.com/ICCV/2025/Workshop/RIWM_Non_Archival#tab-accept) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://neuroailab.github.io/projects/kl_tracing/)
 <!-- end inserted -->
+* **ZWM**: "Zero-shot World Models Are Developmentally Efficient Learners". [![arXiv](https://img.shields.io/badge/arXiv-2604.10333-b31b1b.svg)](https://arxiv.org/abs/2604.10333) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/awwkl/ZWM)
 
 ### 3. Building World Models from 3D Vision Priors
 3D Mesh is also a useful representaiton of the physical world, including benefits such as spatial consistency.
