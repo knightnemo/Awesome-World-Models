@@ -92,6 +92,7 @@ Some other great blogposts on world models include:
   [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/OpenEnvision/WorldFoundry)
 - **world-models.io**, "A structured knowledge platform for discovering and comparing AI world models across robotics, model-based reinforcement learning, simulation engines, embodied AI, and autonomous systems, with model profiles, comparisons, research, benchmarks, and a practical taxonomy." [![Website](https://img.shields.io/badge/Website-Link-blue)](https://world-models.io/) [![Blog](https://img.shields.io/badge/Blog-Link-orange)](https://world-models.io/en/timeline/practical-taxonomy-ai-world-models/)
 - **LightlySSL LeWM Tutorial**, "Train a World Model and Plan with It: train LeWorldModel on a small wall-and-door environment in about five minutes on one GPU, then plan to goal images with CEM". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://docs.lightly.ai/self-supervised-learning/tutorials/package/tutorial_lewm.html) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/lightly-ai/lightly)
+- **Casual-Dynamical AI**, "30 executable, CPU-friendly notebooks that build from ML math and dynamical systems through causal inference, state-space models and planning to toy learned world models with MPC". [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/nisaral/Casual_dynamical_AI)
 
 ---
 ## Surveys of World Models
@@ -492,6 +493,7 @@ Locomotion:
 - [⭐️] "Accelerating Model-Based Reinforcement Learning with State-Space World Models". [![arXiv](https://img.shields.io/badge/arXiv-2502.20168-b31b1b.svg)](https://arxiv.org/abs/2502.20168) 
 - [⭐️] "Learning Humanoid Locomotion with World Model Reconstruction". [![arXiv](https://img.shields.io/badge/arXiv-2502.16230-b31b1b.svg)](https://arxiv.org/abs/2502.16230) 
 - [⭐️] **Robotic World Model**: "Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics. [![arXiv](https://img.shields.io/badge/arXiv-2501.10100-b31b1b.svg)](https://arxiv.org/abs/2501.10100)
+- **GazeMate**, "An open-source low-cost biped whose flow-matching world-action model teaches a 15 KB int8 student that runs on an ESP32, with a MuJoCo digital twin and an in-browser simulator (results are in simulation; the first hardware build is in progress)". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nisaral.github.io/GazeMate/sim/play/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/nisaral/GazeMate)
 
 
 Loco-Manipulation:
@@ -720,6 +722,7 @@ Social Science:
 <!-- end inserted -->
 - **30,000 Hours of Ego-centric Video**: "What 30,000 Hours of Ego-centric Video Does Not Teach". [![arXiv](https://img.shields.io/badge/arXiv-2610.12464-b31b1b.svg)](https://arxiv.org/abs/2610.12464) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fidelity-gap.github.io/)
 - **Counterfactual World Models**: "Counterfactual World Models: JEPAs That Reason About \"What If\"". [![arXiv](https://img.shields.io/badge/arXiv-2611.24778-b31b1b.svg)](https://arxiv.org/abs/2611.24778) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/galilai-group/counterfactual-WM)
+- **Uncertainty-Preserving Distillation for Diffusion World Models**, "Open research code and a falsifiable analysis of whether matching teacher-student value disagreement at a shared latent identifies epistemic uncertainty when a diffusion world model is distilled into a one-step student (small MBPO/SAC testbed)". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/spaces/nisaralll/udwm-distill-lab) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/nisaral/uncertainty-diffusion-world-models)
 
 ## General Approaches to World Models
 ### 1. Foundation World Models
