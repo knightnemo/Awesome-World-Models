@@ -434,6 +434,10 @@ _Refer to https://github.com/LMD0311/Awesome-World-Model for full list._
 - **AW-0**: "Agentic World Action Models". [![arXiv](https://img.shields.io/badge/arXiv-2610.30136-b31b1b.svg)](https://arxiv.org/abs/2610.30136) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-wam.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/ZhuoyangLiu2005/agentic-wam)
 - **RynnWorld-Latent**: "RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions". [![arXiv](https://img.shields.io/badge/arXiv-2610.36791-b31b1b.svg)](https://arxiv.org/abs/2610.36791) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/alibaba-damo-academy/RynnWorld-Latent)
 
+- **ContactFlow**: "ContactFlow: A video action conditioning that transfers across embodiments". [![arXiv](https://img.shields.io/badge/arXiv-2607.26579-b31b1b.svg)](https://arxiv.org/abs/2607.26579) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://contactflow.lol/)
+- **JEV-WAM**: "JEV-WAM: In-Context Learning from Human Ego Demonstrations". [![arXiv](https://img.shields.io/badge/arXiv-2612.09104-b31b1b.svg)](https://arxiv.org/abs/2612.09104) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://primorlee.github.io/JEV-WAM/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/primorLee/JEV-WAM)
+- **I-WAM**: "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens". [![arXiv](https://img.shields.io/badge/arXiv-2612.21000-b31b1b.svg)](https://arxiv.org/abs/2612.21000) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://primorlee.github.io/I-WAM/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/primorLee/I-WAM)
+
 ### 3. World Models for Navigation
 - [⭐️] **NWM**, "Navigation World Models". [![arXiv](https://img.shields.io/badge/arXiv-2412.03572-b31b1b.svg)](https://arxiv.org/abs/2412.03572) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.amirbar.net/nwm/)
 - **EfficientNWM**, "An Efficient and Multi-Modal Navigation System with One-Step World Model". [![arXiv](https://img.shields.io/badge/arXiv-2601.12277-b31b1b.svg)](https://arxiv.org/abs/2601.12277) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robotnav-bot.github.io/nav-onestepwm/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/robotnav-bot/NOW)
@@ -562,6 +566,8 @@ Combining World Models and VLAs:
 
 <!-- end inserted -->
 - **Motus2**: "Motus2: A Self-Evolving General World Model for Dexterous Manipulation". [![arXiv](https://img.shields.io/badge/arXiv-2608.30237-b31b1b.svg)](https://arxiv.org/abs/2608.30237)
+
+- **WM4VLA**: "Real-Time VLAs with World Model Foresight". [![arXiv](https://img.shields.io/badge/arXiv-2612.17132-b31b1b.svg)](https://arxiv.org/abs/2612.17132) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wm4vla.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/ky-ji/WM4VLA)
 
 ### 6. World Models x Policy Learning
 This subsection focuses on general policy learning methods in embodied intelligence via leveraging world models.
@@ -812,6 +818,8 @@ Other Awesome Models:
 * **SPARTAN**: "SPARTAN: A Sparse Transformer World Model Attending to What Matters". [![arXiv](https://img.shields.io/badge/arXiv-2411.06890-b31b1b.svg)](https://arxiv.org/abs/2411.06890) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/group?id=ICML.cc/2025/Workshop/World_Models#tab-accept)
 <!-- end inserted -->
 
+- **ZWM**: "Zero-shot World Models Are Developmentally Efficient Learners". [![arXiv](https://img.shields.io/badge/arXiv-2604.10333-b31b1b.svg)](https://arxiv.org/abs/2604.10333) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/awwkl/ZWM)
+
 ### 2. Building World Models from 2D Vision Priors
 The represents a "bottom-up" approach to achieving intelligence, sensorimotor before abstraction. In the 2D pixel space, world models often build upon pre-existing image/video generation approaches.
 
@@ -1061,6 +1069,8 @@ A recent trend of work is bridging highly-compressed semantic tokens (e.g. langu
 - **Code World Model**: "Code World Model: Coding Agent as World Brain". [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927)
 - **Code as Worlds**: "Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning". [![arXiv](https://img.shields.io/badge/arXiv-2608.27549-b31b1b.svg)](https://arxiv.org/abs/2608.27549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mirros-lab.github.io/code-as-world)
 - **Code World Model 2.0**: "Code World Model 2.0: Towards Infinite Controllable Video Generation". [![arXiv](https://img.shields.io/badge/arXiv-2611.22925-b31b1b.svg)](https://arxiv.org/abs/2611.22925) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.inclusion-ai.org/CodeWorldModel/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/inclusionAI/CodeWorldModel)
+
+- **Ψ-0.6**: "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model". [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b.svg)](https://arxiv.org/abs/2610.32177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)
 
 ### 6. Latent Space World Models
 While learning in the observation space (pixel, 3D mesh, language, etc.) is a common approach, for many applications (planning, policy evaluation, etc.) learning in latent space is sufficient or is believed to lead to even better performace.
