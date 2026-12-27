@@ -328,7 +328,7 @@ _Refer to https://github.com/LMD0311/Awesome-World-Model for full list._
 - **Cosmos Interactive Simulation**: "Interactive World Simulation with Cosmos for Physical AI". [![arXiv](https://img.shields.io/badge/arXiv-2611.06627-b31b1b.svg)](https://arxiv.org/abs/2611.06627) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/nvidia/cosmos)
 - [⭐️] **GR00T 2**: "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation". [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/gr00t-2/) [![Blog](https://img.shields.io/badge/Blog-Link-orange)](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/)
 - **Praxis-1**: "Praxis-1: From Video Pretraining to Robot Control". [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://runway.com/research/praxis-1-video-pretraining-to-robot-control) [![Blog](https://img.shields.io/badge/Blog-Link-orange)](https://runway.com/news/company-news/praxis-1-is-now-available) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/runwayml/praxis-1-oss)
-
+- **HWM-0**: "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling". [![arXiv](https://img.shields.io/badge/arXiv-2612.24933-b31b1b.svg)](https://arxiv.org/abs/2612.24933) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://horizonrobotics.github.io/HWM/)
 
 ### 2. World Models for Manipulation
 - [⭐️] **PointWorld**, [![arXiv](https://img.shields.io/badge/arXiv-2601.03782-b31b1b.svg)](https://www.arxiv.org/abs/2601.03782) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://point-world.github.io)
@@ -595,6 +595,8 @@ This subsection focuses on general policy learning methods in embodied intellige
 * **Hierarchical Task Environments**: "Hierarchical Task Environments as the Next Frontier for Embodied World Models in Robot Soccer". [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8E44AD.svg)](https://openreview.net/group?id=NeurIPS.cc/2025/Workshop/EWM#tab-accept-oral) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://embodied-world-models.github.io/)
 <!-- end inserted -->
 
+- **Cosmos-Latent-Policy**: "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space". [![arXiv](https://img.shields.io/badge/arXiv-2612.23913-b31b1b.svg)](https://arxiv.org/abs/2612.23913) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zyshan0929.github.io/Cosmos-Latent-Policy/)
+
 ### 7. World Models for Policy evaluation
 Real-world policy evaluation is expensive and noisy. The promise of world models is by accurately capturing environment dynamics, it can serve as a surrogate evaluation environment with high correlation to the policy performance in the real world. Before world models, the role for that was simulators: 
 - [⭐️] **Simpler**, "Evaluating Real-World Robot Manipulation Policies in Simulation". [![arXiv](https://img.shields.io/badge/arXiv-2405.05941-b31b1b.svg)](https://arxiv.org/abs/2405.05941) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/simpler-env/SimplerEnv)
@@ -607,6 +609,7 @@ For World Model Evaluation:
 - [⭐️] **SC3-Eval**, "SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation". [![arXiv](https://img.shields.io/badge/arXiv-2606.18610-b31b1b.svg)](https://arxiv.org/abs/2606.18610) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://weichengtseng.github.io/sc3-eval/)
 - [⭐️] **GigaWorld-1**, "GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation". [![arXiv](https://img.shields.io/badge/arXiv-2607.02642-b31b1b.svg)](https://arxiv.org/abs/2607.02642) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://open-gigaai.github.io/giga-world-1/)
 - **StressDream**: "StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement". [![arXiv](https://img.shields.io/badge/arXiv-2606.00267-b31b1b.svg)](https://arxiv.org/abs/2606.00267) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://junwon.me/StressDream/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/CMU-IntentLab/StressDream)
+- **TwinTrial / Ego-100k**: "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators". [![arXiv](https://img.shields.io/badge/arXiv-2612.26425-b31b1b.svg)](https://arxiv.org/abs/2612.26425)
 ---
 
 ## World Models for Science
@@ -1297,7 +1300,7 @@ Generation via World Model". [![arXiv](https://img.shields.io/badge/arXiv-2503.1
 - **VeriPhy**: "VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement". [![arXiv](https://img.shields.io/badge/arXiv-2609.03153-b31b1b.svg)](https://arxiv.org/abs/2609.03153) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://veriphy-ai.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/VeriPhy-AI/VeriPhy)
 - **WorldReward**: "WorldReward: Reward Modeling for Camera-Conditioned World Models". [![arXiv](https://img.shields.io/badge/arXiv-2609.03952-b31b1b.svg)](https://arxiv.org/abs/2609.03952) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://codegoat24.github.io/WorldReward/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/CodeGoat24/WorldReward)
 - **WorldDraft**: "WorldDraft: If Code Builds the World, Can Video Models Just Render It?". [![arXiv](https://img.shields.io/badge/arXiv-2611.16217-b31b1b.svg)](https://arxiv.org/abs/2611.16217) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://haroldchen19.github.io/WorldDraft-site/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/KevinHuge/WorldDraft)
-
+- **WorldAtlas**: "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence". [![arXiv](https://img.shields.io/badge/arXiv-2612.29238-b31b1b.svg)](https://arxiv.org/abs/2612.29238) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openenvision.org/WorldAtlas/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/OpenEnvision/WorldAtlas)
 
 World Models in 3D Mesh Space:
 - **OmniWorld**: "OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling". [![arXiv](https://img.shields.io/badge/arXiv-2509.12201-b31b1b.svg)](https://arxiv.org/abs/2509.12201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yangzhou24.github.io/OmniWorld/)
